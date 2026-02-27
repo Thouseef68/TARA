@@ -1,0 +1,24 @@
+# AI & Deep Learning
+google-generativeai
+tensorflow
+torch
+torchaudio
+faster-whisper
+
+# Computer Vision & Automation
+opencv-python
+pyautogui
+pvporcupine
+
+# Audio & Speech
+sounddevice
+numpy
+pyttsx3
+gTTS
+playsound
+pygame
+
+# System & GUI
+psutil
+python-mpv
+tkinter
